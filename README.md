@@ -159,7 +159,7 @@ fn main() {
 
 The `#[more(...)]` attribute supports the following syntax:
 
-```rust
+```rust ignore
 // Full form
 #[more(key="field_name", value="method_name")]
 
