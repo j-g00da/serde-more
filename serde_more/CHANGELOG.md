@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.5](https://github.com/j-g00da/serde-more/compare/serde_more-v0.1.4...serde_more-v0.1.5) - 2026-12-17
+
+### Other
+
+- don't test attribute syntax code ([#52](https://github.com/j-g00da/serde-more/pull/52))
+
 ## [0.1.4](https://github.com/j-g00da/serde-more/compare/serde_more-v0.1.3...serde_more-v0.1.4) - 2025-11-11
 
 ### Other
