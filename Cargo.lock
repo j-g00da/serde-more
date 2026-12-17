@@ -522,7 +522,7 @@ dependencies = [
 
 [[package]]
 name = "serde_more"
-version = "0.1.4"
+version = "0.1.5"
 dependencies = [
  "rstest",
  "serde",
@@ -534,7 +534,7 @@ dependencies = [
 
 [[package]]
 name = "serde_more_derive"
-version = "0.1.4"
+version = "0.1.5"
 dependencies = [
  "proc-macro2",
  "quote",
